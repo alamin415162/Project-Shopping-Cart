@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AR+Guides&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.navBar {
+    color: antiquewhite;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.shop {
+    grid-template-columns: repeat(5, minmax(100px, 1fr));
+    
+    display: grid;
+    grid-auto-rows: 100px; 
+    /* grid-auto-columns: 100px; */
+    background-color: rgb(73, 94, 94);
+    gap: 10px;
+    justify-content: center;
+    padding: 50px;
+    margin: 50px;
+}
+
+.shop div {
+    background-color: bisque;
+}
+h1 {
+    color: rgb(69, 64, 64);
+}
